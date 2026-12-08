@@ -122,6 +122,24 @@
       "allocation_method": "modeled_synthetic_sae",
       "confidence": "low",
       "notes": "Synthetic small-area estimates (GSS × ACS/PLACES MRP), nationwide tracts + ZCTAs; labeled modeled, never observed."
+    },
+    {
+      "name": "moonhenge",
+      "repo": "HarryBrisson/moonhenge-measure",
+      "tag": "v2026.12.07",
+      "assets": {
+        "aggregation_spec.json": "sha256:303f50774671124748cdef4a8d5fd0a6bb8f8dd3f1e22c78a2a6836871320c4e",
+        "residents.geojson": "sha256:18f0812fd7eb0ee002cf165f17a2a3bb82cd541e39749a886d7331b37fc3a12e",
+        "standing_points.geojson": "sha256:a2db43725f09b721fc0a4530823013c8c61761aa463b37372e8551b4aaa5d659"
+      },
+      "targets": [
+        "ward",
+        "community_area",
+        "chi"
+      ],
+      "allocation_method": "native_source_byop",
+      "confidence": "medium",
+      "notes": "Moonhenge nights: every moonrise and moonset of 2027, the low moon scored against a LIDAR skyline (ISGS Cook County 2022) at 488,627 places to stand along Chicago's streets and paths, as on moonhenge.zagwa.org, clear sky assumed. Two ratio metrics: three-star nights within 400 m of the average resident (2020 Census blocks by population) and two-star-or-better nights at a typical spot."
     }
   ]
 }
