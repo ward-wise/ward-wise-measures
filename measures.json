@@ -122,6 +122,21 @@
       "allocation_method": "modeled_synthetic_sae",
       "confidence": "low",
       "notes": "Synthetic small-area estimates (GSS × ACS/PLACES MRP), nationwide tracts + ZCTAs; labeled modeled, never observed."
+    },
+    {
+      "name": "soundscape",
+      "repo": "HarryBrisson/soundscape-measure",
+      "tag": "v2026.12.14",
+      "assets": {
+        "aggregation_spec.json": "sha256:f2634baec4010bd37888c1bcd8ae55c16440c82af7308823aaa4b33103f8a84c",
+        "music_ties.geojson": "sha256:2562a5e56f465695b3464a759330549fbced7c049006effd29e0a6378c9fe1db"
+      },
+      "targets": [
+        "ward",
+        "community_area",
+        "chi"
+      ],
+      "confidence": "medium"
     }
   ]
 }
