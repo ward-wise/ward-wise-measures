@@ -126,10 +126,10 @@
     {
       "name": "soundscape",
       "repo": "HarryBrisson/soundscape-measure",
-      "tag": "v2026.12.15.1",
+      "tag": "v2026.12.15.2",
       "assets": {
-        "aggregation_spec.json": "sha256:63b7b73d5c20f14f8296cbd8d142210b805976b628a056c8ba5b2f3d1955933c",
-        "music_ties.geojson": "sha256:90e9b7417cc95fa6a29e04ec1a0fb2d4a0e7dafdab4de5b8ca7ef20c0d1eff53"
+        "aggregation_spec.json": "sha256:e4c930cbbd5aab222ea5e9a41ee2bc9d41e5974e78046d8b292d2d18751a5a19",
+        "music_ties.geojson": "sha256:202a1efa30dfa9330336c584286be2aad1a95d89d94e33e4fca431631fe14177"
       },
       "targets": [
         "ward",
